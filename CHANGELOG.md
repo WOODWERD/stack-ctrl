@@ -2,6 +2,9 @@
 
 What changed in each version of [Stack Ctrl](https://woodwerd.github.io/stack-ctrl/), newest first. Versions are x-numbers while Stack Ctrl is a public beta.
 
+## x0.0.4 · 2026-12-27
+- The All WOODWERD tools menu now sorts the tools by what you want to do: track, label, print, review, control or plan. It's in larger type, and it adds Trace Ctrl, Grid Ctrl, WOODWERD Loop, Redline Ctrl and the Support-free library.
+
 ## x0.0.3 · 2026-11-05
 - Proposed stacks: a stack your own Claude read from a photo taken with Photo Ctrl shows above the floor, drawn to scale beside the photo, with how sure each box is.
 - Choose a box to see it outlined in the photo. Swap a box for another of the same model before accepting.
