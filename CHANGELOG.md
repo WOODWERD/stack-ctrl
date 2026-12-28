@@ -2,6 +2,9 @@
 
 What changed in each version of [Stack Ctrl](https://woodwerd.github.io/stack-ctrl/), newest first. Versions are x-numbers while Stack Ctrl is a public beta.
 
+## x0.0.5 · 2026-12-27
+- The All WOODWERD tools menu lists Tool Profiles, the shared library of tool profiles.
+
 ## x0.0.4 · 2026-12-27
 - The All WOODWERD tools menu now sorts the tools by what you want to do: track, label, print, review, control or plan. It's in larger type, and it adds Trace Ctrl, Grid Ctrl, WOODWERD Loop, Redline Ctrl and the Support-free library.
 
