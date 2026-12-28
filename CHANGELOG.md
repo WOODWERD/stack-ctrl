@@ -2,6 +2,9 @@
 
 What changed in each version of [Stack Ctrl](https://woodwerd.github.io/stack-ctrl/), newest first. Versions are x-numbers while Stack Ctrl is a public beta.
 
+## x0.0.7 · 2026-12-28
+- The page's title says what the tool is for, so searches can find it.
+
 ## x0.0.6 · 2026-12-27
 - The All WOODWERD tools menu lists Know Tools, guides to using hand tools correctly.
 
