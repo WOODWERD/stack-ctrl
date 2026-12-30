@@ -2,6 +2,9 @@
 
 What changed in each version of [Stack Ctrl](https://woodwerd.github.io/stack-ctrl/), newest first. Versions are x-numbers while Stack Ctrl is a public beta.
 
+## x0.0.9 · 2026-12-29
+- The All WOODWERD tools menu lists Know 3D Printing under Know it, in place of the Support-free library.
+
 ## x0.0.8 · 2026-12-29
 - Know Tools moved to Know it, a new group in the All WOODWERD tools menu.
 
